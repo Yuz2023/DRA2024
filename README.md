@@ -23,3 +23,7 @@ df = pd.read_csv("2024-11-12/SORA_Long1_002_ALL.csv.gz", skiprows=15, header=1, 
 ```
 
 The scripts in `code/` point to the original `.csv` paths; change the path to the `.csv.gz` file.
+
+## License
+
+The data in this repository are released under [CC BY 4.0](LICENSE).
